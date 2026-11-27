@@ -242,7 +242,7 @@ addEventListener('mousemove', e => {
 });
 const dc = $('#dino-cursor'); let last = 0;
 addEventListener('mousemove', e => {
-  dc.style.transform = `translate(${e.clientX - 6}px,${e.clientY - 6}px)`;
+  dc.style.transform = `translate(${e.clientX - 17}px,${e.clientY - 4}px)`;
   const n = Date.now();
   if (n - last > 140) {
     last = n; const p = document.createElement('span');
@@ -250,3 +250,5 @@ addEventListener('mousemove', e => {
     document.body.appendChild(p); setTimeout(() => p.remove(), 1100);
   }
 });
+addEventListener('mousedown', () => document.body.classList.add('press'));
+addEventListener('mouseup', () => document.body.classList.remove('press'));

@@ -187,3 +187,10 @@ footer{position:relative;z-index:1;text-align:center;padding:40px 10px;opacity:.
 .card p:not(.meta):not(.stack):not(.mini),.sub,.tagline,.m-sum,.m-info .list.small li,.slide li,.skills small,.wrap-grid span,.list li,.contact>p:first-child{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 .contact>p:first-child{text-align:center}
 @media (max-width:900px){.tagline{text-align:justify}}
+
+/* ===== Cursor: cute paw in the dino mascot colours ===== */
+#dino-cursor svg{width:34px;height:34px;display:block;overflow:visible;transform:rotate(-12deg);transition:transform .12s;
+  filter:drop-shadow(0 3px 3px rgba(0,0,0,.55)) drop-shadow(0 0 7px rgba(255,213,74,.35))}
+#dino-cursor{animation:pawbob 1.6s ease-in-out infinite}
+@keyframes pawbob{50%{margin-top:-2px}}
+body.press #dino-cursor svg{transform:rotate(-12deg) scale(.82)}
