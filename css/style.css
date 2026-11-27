@@ -187,19 +187,3 @@ footer{position:relative;z-index:1;text-align:center;padding:40px 10px;opacity:.
 .card p:not(.meta):not(.stack):not(.mini),.sub,.tagline,.m-sum,.m-info .list.small li,.slide li,.skills small,.wrap-grid span,.list li,.contact>p:first-child{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 .contact>p:first-child{text-align:center}
 @media (max-width:900px){.tagline{text-align:justify}}
-
-<div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
-  <p class="text-gray-300 max-w-xl mx-auto" style="text-align: center;">
-    Whether you are considering a project collaboration, a speaking engagement, or an academic discussion, I would be glad to hear from you.
-  </p>
-  
-  <div class="cta">
-    <a class="btn gold" data-link="whatsapp">Message on WhatsApp</a>
-    <a class="btn ghost" data-link="email">Send an Email</a>
-    <a class="btn ghost" data-link="cv" id="cv-btn">View my CV</a>
-  </div>
-  
-  <div class="socials" data-socials></div>
-  
-  <p class="quote" style="text-align: center;">“Feel excited to grow.”</p>
-</div>

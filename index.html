@@ -7,10 +7,60 @@
 <meta name="description" content="Academic portfolio of Lubna Qurrotu A'Yunin: Physics undergraduate, Google Student Ambassador 2026, technology, writing, public speaking, and leadership.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦖</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Gochi+Hand&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/intro.css">
+<script>/* decide before first paint: 3D intro (first visit in this tab) or walking-dino waiting page (refresh).
+   ?intro forces the intro, ?wait forces the waiting page */
+(function(){var d=document.documentElement,q=location.search,seen=false;
+try{seen=sessionStorage.getItem('introSeen')}catch(e){}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('no-intro','no-wait');return}
+if(/[?&]intro\b/.test(q)){d.classList.add('no-wait');return}
+if(/[?&]wait\b/.test(q)||seen){d.classList.add('no-intro');return}
+d.classList.add('no-wait')})();</script>
+<noscript><style>#intro,#wait{display:none}</style></noscript>
 </head>
 <body>
+<!-- ================= INTRO: floating 3D island (js/intro.js) ================= -->
+<div id="intro" role="dialog" aria-label="Welcome intro">
+  <canvas aria-hidden="true"></canvas>
+  <div class="i-vignette"></div>
+  <p class="i-cta" aria-hidden="true">
+  </p>
+  <h1 class="i-title"></span></h1>
+  <div class="i-portal"></div>
+  <button class="i-skip" type="button" data-intro="skip">Skip intro ›</button>
+</div>
+
+<!-- ================= WAITING PAGE: dino walking (shown on refresh, 5 s) ================= -->
+<div id="wait" role="status" aria-live="polite">
+  <div class="w-sky" aria-hidden="true"></div>
+  <div class="w-stage" aria-hidden="true">
+    <div class="w-props"><span>🌿</span><span>🪨</span><span>🦴</span><span>📚</span><span>🌴</span><span>🥚</span><span>🌿</span><span>🪨</span><span>🦴</span><span>📚</span><span>🌴</span><span>🥚</span></div>
+    <svg class="w-dino" viewBox="0 0 300 280">
+      <defs><linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="0" y2="270">
+        <stop offset="0" stop-color="#52f0a4"/><stop offset=".55" stop-color="#35d488"/><stop offset="1" stop-color="#7f8cf2"/></linearGradient></defs>
+      <g class="w-bob">
+        <path class="w-tail" d="M150 176 C95 186 45 176 25 131 C18 113 20 96 28 84 C40 120 80 140 140 140Z" fill="url(#wg)"/>
+        <g class="w-leg back" fill="url(#wg)"><ellipse cx="125" cy="200" rx="32" ry="36"/><rect x="110" y="212" width="28" height="48" rx="12"/><rect x="104" y="250" width="44" height="18" rx="9"/></g>
+        <ellipse cx="150" cy="168" rx="62" ry="56" fill="url(#wg)"/>
+        <g class="w-head">
+          <rect x="158" y="80" width="82" height="115" rx="36" fill="url(#wg)" transform="rotate(12 199 137)"/>
+          <rect x="150" y="22" width="128" height="82" rx="32" fill="url(#wg)"/>
+          <ellipse cx="205" cy="40" rx="40" ry="10" fill="#fff" opacity=".18"/>
+          <rect class="w-eye" x="200" y="44" width="24" height="10" rx="5" fill="#1c2550" transform="rotate(28 212 49)"/>
+        </g>
+        <path d="M232 132 L256 148 L236 168Z M196 136 L220 150 L200 170Z" fill="url(#wg)" stroke="#35d488" stroke-width="6" stroke-linejoin="round"/>
+      </g>
+      <g class="w-leg front" fill="url(#wg)"><rect x="165" y="185" width="30" height="72" rx="14"/><rect x="163" y="250" width="44" height="18" rx="9"/></g>
+    </svg>
+    <div class="w-ground"></div>
+  </div>
+  <p class="w-text">The dino is fetching your books<span class="w-dots"></span></p>
+  <div class="w-bar"><i></i></div>
+  <p class="w-meta"><span class="w-pct">0%</span> · click anywhere to skip</p>
+</div>
+
 <div id="dino-cursor" aria-hidden="true">🦖</div>
 
 <!-- Background world: a floating library in a Jurassic canopy -->
@@ -56,7 +106,7 @@
 </section>
 
 <div class="stats">
-  <div class="stat"><b data-count="2000">2,000</b><span>Selected accross Indonesia from over 81,800+ applicants (top 2.4% rate). Representing a rigorous standard of academic dedication and leadership excellence nationwide</span></div>
+  <div class="stat"><b data-count="2000">2,000</b><span>Selected across Indonesia from over 81,800+ applicants (top 2.4% rate). Representing a rigorous standard of academic dedication and leadership excellence nationwide</span></div>
   <div class="stat"><b data-count="1000">3,000+</b><span>Participants engaged across 15+ diverse student events and workshops. Achieved a cumulative 88% participant satisfaction rate and 12% growth in repeat attendees.</span></div>
   <div class="stat"><b data-count="55">100+</b><span>Team members and volunteers managed across large-scale initiatives as Project Officer. Directed over 2,200 total volunteer hours with a budget and timeline completion rate.</span></div>
   <div class="stat"><b data-count="20">20</b><span>High-impact digital assets produced for GSA outreach, featuring 20+ educational entertained videos strategically targeted social media campaigns.</span></div>
@@ -98,8 +148,8 @@
         <div><b>Programming</b><i style="--w:80%"></i><small>Python, Java, JavaScript, CSS, and HTML</small></div>
         <div><b>Instrumentation</b><i style="--w:85%"></i><small>Electronic Assembly, Porteus, Circuit Design, Soldering</small></div>
         <div><b>Networking</b><i style="--w:75%"></i><small>CCNA: IPv4/IPv6, VLSM, routing, and switching</small></div>
-        <div><b>Data Visualization</b><i style="--w:88%"></i><small>Canva, Figma, Excell, and Blender</small></div>
-        <div><b>Leadership</b><i style="--w:90%"></i><small>Led committees of up to 100+ members; events of 1,500+ participants</small></div>
+        <div><b>Data Visualization</b><i style="--w:88%"></i><small>Canva, Figma, Excel, and Blender</small></div>
+        <div><b>Leadership</b><i style="--w:90%"></i><small>Led committees of 100+ members; events of 1,500+ participants</small></div>
         <div><b>Languages</b><i style="--w:78%"></i><small>Indonesian (native), English (proficient), German and Korean (basic)</small></div>
       </div>
     </div>
@@ -248,6 +298,7 @@
   </div>
 </div>
 
+<script src="js/intro.js"></script>
 <script src="js/content.js"></script>
 <script src="js/script.js"></script>
 </body>

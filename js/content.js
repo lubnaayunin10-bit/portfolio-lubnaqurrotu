@@ -5,13 +5,14 @@
    ===================================================================== */
 /* =====================================================================
    1) EDIT YOUR LINKS HERE
-   ===================================================================== */
+      */
 const LINKS = {
   linkedin:  "https://www.linkedin.com/in/lubnaqurrotuayunin",
   instagram: "https://www.instagram.com/lubnaqrrtu/",
   tiktok:    "https://www.tiktok.com/@lubskiiy",
   whatsapp:  "https://wa.me/6281386623660?text=Hello%20Lubna%2C%20I%20viewed%20your%20portfolio!",
   email:     "mailto:lubnaayunin10@gmail.com",
+  github:    "https://github.com/lubskiiy",
   cv:        ""            // paste your CV link (Google Drive / PDF). Empty = button hidden.
 };
 const PROFILE_PHOTO = "";  // e.g. "assets/foto.jpg". Empty = shows the initials "LA".
