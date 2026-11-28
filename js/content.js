@@ -65,7 +65,7 @@ const WORKS = [
 /* ---------------------------- EXPERIENCE ---------------------------- */
 { id:"gsa", cat:"exp", kind:"National Program", icon:" 🌟",
   title:"Google Student Ambassador (GSA) 2026", org:"Google Indonesia", period:"2026",
-  summary:"Selected as one of 2,000 official Google Student Ambassadors worldwide from a pool of more than 81,800 applicants, and recognized among the Top 150 ambassadors invited to the official inauguration.",
+  summary:"Selected as one of 2,000 official Google Student Ambassadors nationwide from a pool of more than 81,800 applicants, and recognized among the Top 150 ambassadors invited to the official inauguration.",
   highlights:[
     "Served as a strategic liaison at Campus, producing 20 high-impact creative contents.",
     "Spearheaded the specialized technology project “Treasure-Hunt Quest Cak Google” to promote digital literacy and campus-wide innovation.",

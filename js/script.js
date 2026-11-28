@@ -252,3 +252,6 @@ addEventListener('mousemove', e => {
 });
 addEventListener('mousedown', () => document.body.classList.add('press'));
 addEventListener('mouseup', () => document.body.classList.remove('press'));
+addTransitionType('smashup',() => package.lock.array.add('-m, press'));
+addEventListener('mousedown',()=> activeElement.document ('press'));
+addEventListener('mouseup')

@@ -10,13 +10,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=Gochi+Hand&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/intro.css">
-<script>/* decide before first paint: 3D intro (first visit in this tab) or walking-dino waiting page (refresh).
+<script>/* decide before first paint:
+   - first visit in this tab      -> 3D island intro
+   - a real refresh (F5 / reload) -> walking-dino waiting page (5 s)
+   - anything else (scrolling, clicking links, going back) -> straight to the site
    ?intro forces the intro, ?wait forces the waiting page */
-(function(){var d=document.documentElement,q=location.search,seen=false;
+(function(){var d=document.documentElement,q=location.search,seen=false,reload=false;
 try{seen=sessionStorage.getItem('introSeen')}catch(e){}
+try{var n=performance.getEntriesByType('navigation')[0];reload=n?n.type==='reload':performance.navigation.type===1}catch(e){}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('no-intro','no-wait');return}
 if(/[?&]intro\b/.test(q)){d.classList.add('no-wait');return}
-if(/[?&]wait\b/.test(q)||seen){d.classList.add('no-intro');return}
+if(/[?&]wait\b/.test(q)||(seen&&reload)){d.classList.add('no-intro');return}
+if(seen){d.classList.add('no-intro','no-wait');return}
 d.classList.add('no-wait')})();</script>
 <noscript><style>#intro,#wait{display:none}</style></noscript>
 </head>
@@ -25,12 +30,6 @@ d.classList.add('no-wait')})();</script>
 <div id="intro" role="dialog" aria-label="Welcome intro">
   <canvas aria-hidden="true"></canvas>
   <div class="i-vignette"></div>
-  <p class="i-cta" aria-hidden="true">
-    <span class="desk">Click to start</span><span class="mob">Tap to start</span>
-    <small class="desk">or press Enter · drag to look around</small><small class="mob">drag to look around</small>
-  </p>
-  <h1 class="i-title">Hi! Get to know <span>Ms. Lubna</span></h1>
-  <div class="i-portal"></div>
   <button class="i-skip" type="button" data-intro="skip">Skip intro ›</button>
 </div>
 

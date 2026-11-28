@@ -1,6 +1,7 @@
 :root{--jungle:#06130c;--fern:#0e2a1a;--moss:#1d4a2c;--gold:#f5c04a;--amber:#d4961c;--bone:#fff4d6;--glass:rgba(255,244,214,.06);--line:rgba(245,192,74,.28);--px:0px;--py:0px}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:80px;overscroll-behavior-y:none}
+body{overscroll-behavior-y:none}
 body{font-family:'Nunito',system-ui,sans-serif;color:var(--bone);line-height:1.65;background:radial-gradient(1200px 700px at 80% -10%,#1f5a35 0,transparent 60%),radial-gradient(900px 600px at -10% 40%,#143d24 0,transparent 55%),linear-gradient(180deg,#06130c,#0a2214 50%,#06130c);background-attachment:fixed;overflow-x:hidden}
 body.lock{overflow:hidden}
 h1,h2,h3,h4,.brand,.btn,.filters button{font-family:'Fredoka',sans-serif}
